@@ -1,5 +1,4 @@
-## Model 
- 
+
 Bike 
 ----- 
 - BikeId 
